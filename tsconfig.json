@@ -1,0 +1,22 @@
+{
+  // https://nuxt.com/docs/guide/concepts/typescript
+  "extends": "./.nuxt/tsconfig.json",
+  "include": [
+    "/packages/**/*.ts",
+    "/**/*.ts",
+    "/**/*.d.ts",
+    "/**/*.tsx",
+    "/**/*.vue",
+    "/types/**/*.ts",
+    "/types/**/*.d.ts",
+    "/composables/useMaterial.js",
+    ".nuxt/**/*.d.ts",
+  ],
+  "compilerOptions": {
+    "module": "es2022",
+    "lib": [
+      "es6",
+      "dom"
+    ]
+  }
+}

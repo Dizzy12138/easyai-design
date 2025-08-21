@@ -1,0 +1,29 @@
+.swiper-wrapper {
+  align-items: center !important;
+}
+
+.swiper-button-prev, .swiper-button-next {
+  width: 42px !important;
+  height: 42px !important;
+  background-color: rgba(0, 0, 0, 0.1) !important;
+  border-radius: 50% !important;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.swiper-button-prev::after, .swiper-button-next::after {
+  font-size: 16px !important;
+  font-weight: bold !important;
+  color: rgb(255, 255, 255) !important;
+}
+
+.swiper-button-prev:hover, .swiper-button-next:hover {
+  background-color: rgba(0, 0, 0, 0.2) !important;
+  color: rgba(255, 255, 255) !important;
+  transform: scale(1.1) !important;
+}
+
+.swiper:hover .swiper-button-next,
+.swiper:hover .swiper-button-prev {
+  opacity: 1 !important;
+}

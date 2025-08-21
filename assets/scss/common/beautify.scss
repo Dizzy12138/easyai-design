@@ -1,0 +1,85 @@
+::-webkit-scrollbar {
+  width: 7px;
+  background: rgba(var(--v-theme-primary), 0.24);
+}
+
+::-webkit-scrollbar:horizontal {
+  height: 7px;
+  background: rgba(var(--v-theme-primary), 0.24);
+}
+
+::-webkit-scrollbar-thumb,
+::-webkit-scrollbar-thumb-horizontal {
+  border-radius: 0.5rem;
+  background: rgba(var(--v-theme-primary), 1);
+}
+
+::-webkit-scrollbar-corner {
+  display: none;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.two-line {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.three-line {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+.landing-warpper {
+  border: 2px dashed #aaa;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.gap-2 {
+  gap: 8px;
+}
+
+.gap-3 {
+  gap: 16px;
+}
+
+.gap-4 {
+  gap: 24px;
+}
+
+.w-screen {
+  width: 100vw !important;
+}
+
+.h-screen {
+  height: 100vh !important;
+}
+
+.card-title {
+  color: rgba(var(--v-theme-grey-800)) !important;
+  font-weight: bold !important;
+  font-size: 18px !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.scroll-warpper {
+  height: calc(100vh - 64px);
+  overflow-y: auto;
+}

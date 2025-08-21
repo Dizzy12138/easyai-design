@@ -1,0 +1,12 @@
+// enforce font globally
+// @use "vuetify/variables";
+@import "./variables";
+@import 'vuetify/styles';
+//@import "./override";
+@import "./common/gradients.scss";
+@import "./common/animation.scss";
+@import "./common/beautify.scss";
+@import "./common/swiper.scss";
+@import "./common/ant-design.scss";
+
+@import './pages/editor';
